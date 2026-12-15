@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:**[(https://gamma.app/docs/Riesgos-de-coberturas-en-una-nueva-linea-de-chipa-congelada-hnumdg08b018ld6)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
